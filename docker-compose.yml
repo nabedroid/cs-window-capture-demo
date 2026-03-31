@@ -1,0 +1,7 @@
+services:
+  builder:
+    image: mcr.microsoft.com/dotnet/sdk:8.0
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: dotnet publish -c Release -r win-x64 --self-contained true -o ./out
